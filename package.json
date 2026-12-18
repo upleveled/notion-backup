@@ -11,10 +11,10 @@
   "main": "index.js",
   "dependencies": {
     "axios": "1.22.0",
-    "p-map": "7.1.1"
+    "p-map": "7.1.2"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "eslint": "10.16.0",
     "eslint-config-upleveled": "11.0.3",
     "prettier": "3.10.2",
